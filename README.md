@@ -148,3 +148,10 @@ Made by a small team at [Google Creative Lab](https://github.com/googlecreativel
 This is not an officially supported Google product. This project is not
 eligible for the [Google Open Source Software Vulnerability Rewards
 Program](https://bughunters.google.com/open-source-security).
+
+
+## Usage Notes
+All materials are shared for learning reference.
+Please respect copyright of original works.
+Open an issue if you find invalid content.
+⭐ Thanks for your support.
