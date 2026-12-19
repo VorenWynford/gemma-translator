@@ -155,3 +155,10 @@ All materials are shared for learning reference.
 Please respect copyright of original works.
 Open an issue if you find invalid content.
 ⭐ Thanks for your support.
+
+
+## 🏢 Internal Open Source
+This project is for internal use only.
+External distribution and commercial use are forbidden.
+## 📮 Contact
+Reach maintainer for access and support.
